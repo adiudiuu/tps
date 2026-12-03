@@ -7,12 +7,14 @@
 他言語: [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [English](/llms.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt)
 UI: 簡体中国語がデフォルト（クエリなし）；`?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-カタログ（Libraryのライブ件数）: **モデル430**、**GPU251**。データ更新 **2026-11-26**（`UPDATED_AT_BEIJING`）。
+カタログ（Libraryのライブ件数）: **モデル436**、**GPU251**。データ更新 **2026-12-03**（`UPDATED_AT_BEIJING`）。
 
 ## カタログの主要モデル
 
 | モデル | 掲載理由 |
 |--------|----------|
+| **Amazon Ergo** | Amazon FMRオープンウェイトテキストMoE、1.1T-A55B、GQA + 48 SWA / 16グローバル、ネイティブ1Mコンテキスト（HF / ModelScope、既定MXFP4、2026-12-01） |
+| **Olmicro 2.7B** | Ai2完全オープンhybrid密ベース、2.69B、24 GDN + 6フル注意、ネイティブ64Kコンテキスト（HF / ModelScope、Apache 2.0、重み 2026-11-30） |
 | **ERNIE 5.5 Flash Preview** | BaiduオープンウェイトテキストMoEのpost-train中間重み、280B-A14B、Flash Baseと同幾何＋DSpark、ネイティブ1Mコンテキスト（HF / ModelScope、Apache 2.0、重み 2026-11-23） |
 | **Ling-3.2-air** | inclusionAIオープンウェイトハイブリッド線形マルチモーダルMoE、124B-A5.5B、35 KDA + 7 Gated MLA、ネイティブ262Kコンテキスト（HF / ModelScope、MIT、2026-11-23） |
 | **Inkling 2 Mini** | Thinking Machinesオープンウェイト循環マルチモーダルMoE、26.4B-A3.4B、20スライディング＋4グローバル、ネイティブ1Mコンテキスト（HF NVFP4、Apache 2.0、2026-11-20） |

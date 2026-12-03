@@ -7,12 +7,14 @@
 Другие языки: [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [English](/llms.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt) / [日本語](/llms.ja.txt)
 Интерфейс: упрощённый китайский по умолчанию (без query); `?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-Каталог (живые счётчики в Library): **430 моделей**, **251 GPU**. Данные обновлены **2026-11-26** (`UPDATED_AT_BEIJING`).
+Каталог (живые счётчики в Library): **436 моделей**, **251 GPU**. Данные обновлены **2026-12-03** (`UPDATED_AT_BEIJING`).
 
 ## Популярные модели в каталоге
 
 | Модель | Почему в списке |
 |--------|-----------------|
+| **Amazon Ergo** | Открытая текстовая MoE Amazon FMR, 1.1T-A55B, GQA + 48 SWA / 16 глобальных, нативный контекст 1M (HF / ModelScope, MXFP4 по умолчанию, 2026-12-01) |
+| **Olmicro 2.7B** | Полностью открытая hybrid-плотная база Ai2, 2.69B, 24 GDN + 6 полного внимания, нативный контекст 64K (HF / ModelScope, Apache 2.0, веса 2026-11-30) |
 | **ERNIE 5.5 Flash Preview** | Открытая текстовая MoE Baidu после post-train, 280B-A14B, та же геометрия что Flash Base + DSpark, нативный контекст 1M (HF / ModelScope, Apache 2.0, веса 2026-11-23) |
 | **Ling-3.2-air** | Открытый гибридный линейный мультимодальный MoE inclusionAI, 124B-A5.5B, 35 KDA + 7 Gated MLA, нативный контекст 262K (HF / ModelScope, MIT, 2026-11-23) |
 | **Inkling 2 Mini** | Открытый зацикленный мультимодальный MoE Thinking Machines, 26.4B-A3.4B, 20 скользящих + 4 глобальных, нативный контекст 1M (HF NVFP4, Apache 2.0, 2026-11-20) |

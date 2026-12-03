@@ -6,12 +6,14 @@ Site: https://tps.bunai.cc/
 Source: https://github.com/adiudiuu/tps
 Languages: English (this file) / [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt) / [日本語](/llms.ja.txt). UI: Simplified Chinese default (no query); `?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`.
 
-Catalog (live counts in-app Library): **430 models**, **251 GPUs**. Data updated **2026-11-26** (`UPDATED_AT_BEIJING`).
+Catalog (live counts in-app Library): **436 models**, **251 GPUs**. Data updated **2026-12-03** (`UPDATED_AT_BEIJING`).
 
 ## Popular models you can estimate (in catalog)
 
 | Model | Why listed |
 |-------|------------|
+| **Amazon Ergo** | Amazon FMR open-weight text MoE, 1.1T-A55B, GQA + 48 SWA/16 global, native 1M ctx (HF / ModelScope, MXFP4 default, 2026-12-01) |
+| **Olmicro 2.7B** | Ai2 fully-open hybrid dense base, 2.69B, 24 GDN + 6 full attention, native 64K ctx (HF / ModelScope, Apache 2.0, weights 2026-11-30) |
 | **ERNIE 5.5 Flash Preview** | Baidu open-weight post-trained text MoE, 280B-A14B, same geometry as Flash Base + DSpark, native 1M ctx (HF / ModelScope, Apache 2.0, weights 2026-11-23) |
 | **Ling-3.2-air** | inclusionAI open-weight hybrid-linear multimodal MoE, 124B-A5.5B, 35 KDA + 7 Gated MLA, native 262K ctx (HF / ModelScope, MIT, 2026-11-23) |
 | **Inkling 2 Mini** | Thinking Machines open-weight looped multimodal MoE, 26.4B-A3.4B, 20 sliding + 4 global, native 1M ctx (HF NVFP4, Apache 2.0, 2026-11-20) |
