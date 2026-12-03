@@ -1,6 +1,12 @@
 // src/data/models/index.js
 // Models sorted by release date, newest first
 
+import amazon_ergo from './amazon_ergo/index.js'
+import olmicro_2_7b from './olmicro_2_7b/index.js'
+import olmicro_1_4b from './olmicro_1_4b/index.js'
+import olmicro_810m from './olmicro_810m/index.js'
+import olmicro_450m from './olmicro_450m/index.js'
+import olmicro_275m from './olmicro_275m/index.js'
 import ernie55_flash_preview from './ernie55_flash_preview/index.js'
 import ling3_2_air from './ling3_2_air/index.js'
 import inkling_2_mini from './inkling_2_mini/index.js'
@@ -433,9 +439,14 @@ import llama_pro_8b from './llama_pro_8b/index.js'
 import llama2_chinese_13b from './llama2_chinese_13b/index.js'
 import linly_7b from './linly_7b/index.js'
 
-// Registered model counts: 430 unique (Library Dense 316 + MoE 114 by type)
+// Registered model counts: 436 unique (Library Dense 321 + MoE 115 by type)
 export const DENSE_MODELS = [
   // 2026
+  olmicro_2_7b,
+  olmicro_1_4b,
+  olmicro_810m,
+  olmicro_450m,
+  olmicro_275m,
   sensenova_loop_9b_ga,
   sensenova_loop_9b,
   nemotron_3_5_bolt_e4b,
@@ -756,6 +767,7 @@ export const DENSE_MODELS = [
 
 export const MOE_MODELS = [
   // 2026
+  amazon_ergo,
   ernie55_flash_preview,
   ling3_2_air,
   inkling_2_mini,

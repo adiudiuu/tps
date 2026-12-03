@@ -7,12 +7,14 @@
 其他語言：[簡體中文](/llms.zh.txt) / [English](/llms.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt) / [日本語](/llms.ja.txt)
 界面：簡體中文預設（不加 lang）；`?lang=zh-TW`（繁體中文）/ `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-站內即時數量：**430 個模型**、**251 個 GPU**。資料更新至 **2026-11-26**（`UPDATED_AT_BEIJING`）。
+站內即時數量：**436 個模型**、**251 個 GPU**。資料更新至 **2026-12-03**（`UPDATED_AT_BEIJING`）。
 
 ## 可估計的熱門模型（均已入庫）
 
 | 模型 | 選取原因 |
 |------|----------|
+| **Amazon Ergo** | Amazon FMR 開源文本 MoE，1.1T-A55B，GQA + 48 滑動窗 / 16 全局，原生 1M 上下文（HF / ModelScope，預設 MXFP4，2026-12-01） |
+| **Olmicro 2.7B** | Ai2 全開源 hybrid 稠密基座，2.69B，24 GDN + 6 全注意力，原生 64K 上下文（HF / ModelScope，Apache 2.0，權重 2026-11-30） |
 | **ERNIE 5.5 Flash Preview** | 百度開源文本 MoE post-train 中間權重，280B-A14B，幾何同 Flash Base + DSpark，原生 1M 上下文（HF / ModelScope，Apache 2.0，權重 2026-11-23） |
 | **Ling-3.2-air** | inclusionAI 開源混合線性多模態 MoE，124B-A5.5B，35 KDA + 7 Gated MLA，原生 262K 上下文（HF / ModelScope，MIT，2026-11-23） |
 | **Inkling 2 Mini** | Thinking Machines 開源循環多模態 MoE，26.4B-A3.4B，20 滑動窗 + 4 全局，原生 1M 上下文（HF NVFP4，Apache 2.0，2026-11-20） |
