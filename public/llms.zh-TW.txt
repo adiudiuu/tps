@@ -7,12 +7,17 @@
 其他語言：[簡體中文](/llms.zh.txt) / [English](/llms.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt) / [日本語](/llms.ja.txt)
 界面：簡體中文預設（不加 lang）；`?lang=zh-TW`（繁體中文）/ `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-站內即時數量：**430 個模型**、**251 個 GPU**。資料更新至 **2026-11-26**（`UPDATED_AT_BEIJING`）。
+站內即時數量：**439 個模型**、**251 個 GPU**。資料更新至 **2026-12-17**（`UPDATED_AT_BEIJING`）。
 
 ## 可估計的熱門模型（均已入庫）
 
 | 模型 | 選取原因 |
 |------|----------|
+| **Qwen4-35B-A3B** | 阿里 Qwen 開源多模態 MoE，35B-A3B 另加 20B n-gram 與 2B MTP，30 GDN + 10 稀疏注意力，原生 1M 上下文（HF / ModelScope，Apache 2.0，2026-12-03） |
+| **Ling-3.2-flash** | inclusionAI 開源混合線性多模態 MoE，560B-A25B，63 KDA + 9 Gated MLA，原生 262K 上下文（HF / ModelScope，MIT FP8，2026-12-07） |
+| **Amazon Ergo** | Amazon FMR 開源文本 MoE，1.1T-A55B，48 層滑動窗 + 16 層全局注意力，原生 1M 上下文（HF / ModelScope，MXFP4，2026-12-01） |
+| **Olmicro** | Ai2 全開源 hybrid 基座，275M / 450M / 810M / 1.4B / 2.7B，Gated DeltaNet + 全注意力，原生 64K 上下文（HF / ModelScope，Apache 2.0，權重 2026-11-30） |
+| **Nemotron 3.5 Bolt E2B** | NVIDIA 開源 Gemma-4-E2B 後訓練稠密 SLM，5.1B（2B effective），滑動窗 + 全局注意力，原生 128K 上下文（HF BF16，2026-12-04） |
 | **ERNIE 5.5 Flash Preview** | 百度開源文本 MoE post-train 中間權重，280B-A14B，幾何同 Flash Base + DSpark，原生 1M 上下文（HF / ModelScope，Apache 2.0，權重 2026-11-23） |
 | **Ling-3.2-air** | inclusionAI 開源混合線性多模態 MoE，124B-A5.5B，35 KDA + 7 Gated MLA，原生 262K 上下文（HF / ModelScope，MIT，2026-11-23） |
 | **Inkling 2 Mini** | Thinking Machines 開源循環多模態 MoE，26.4B-A3.4B，20 滑動窗 + 4 全局，原生 1M 上下文（HF NVFP4，Apache 2.0，2026-11-20） |
