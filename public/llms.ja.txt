@@ -7,12 +7,17 @@
 他言語: [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [English](/llms.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt)
 UI: 簡体中国語がデフォルト（クエリなし）；`?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-カタログ（Libraryのライブ件数）: **モデル430**、**GPU251**。データ更新 **2026-11-26**（`UPDATED_AT_BEIJING`）。
+カタログ（Libraryのライブ件数）: **モデル439**、**GPU251**。データ更新 **2026-12-17**（`UPDATED_AT_BEIJING`）。
 
 ## カタログの主要モデル
 
 | モデル | 掲載理由 |
 |--------|----------|
+| **Qwen4-35B-A3B** | Alibaba Qwen のオープンウェイトマルチモーダル MoE。35B-A3B に 20B n-gram と 2B MTP。30 GDN + 10 スパース注意、ネイティブ 1M コンテキスト（HF / ModelScope、Apache 2.0、2026-12-03） |
+| **Ling-3.2-flash** | inclusionAI のオープンウェイト混合線形マルチモーダル MoE。560B-A25B、63 KDA + 9 Gated MLA、ネイティブ 262K コンテキスト（HF / ModelScope、MIT FP8、2026-12-07） |
+| **Amazon Ergo** | Amazon FMR のオープンウェイトテキスト MoE。1.1T-A55B、48 SWA + 16 グローバル、ネイティブ 1M コンテキスト（HF / ModelScope、MXFP4、2026-12-01） |
+| **Olmicro** | Ai2 の完全オープン hybrid ベース。275M / 450M / 810M / 1.4B / 2.7B、Gated DeltaNet + 全注意、ネイティブ 64K コンテキスト（HF / ModelScope、Apache 2.0、重み 2026-11-30） |
+| **Nemotron 3.5 Bolt E2B** | NVIDIA の Gemma-4-E2B 事後学習稠密 SLM。5.1B（実効 2B）、スライディング+グローバル注意、ネイティブ 128K コンテキスト（HF BF16、2026-12-04） |
 | **ERNIE 5.5 Flash Preview** | BaiduオープンウェイトテキストMoEのpost-train中間重み、280B-A14B、Flash Baseと同幾何＋DSpark、ネイティブ1Mコンテキスト（HF / ModelScope、Apache 2.0、重み 2026-11-23） |
 | **Ling-3.2-air** | inclusionAIオープンウェイトハイブリッド線形マルチモーダルMoE、124B-A5.5B、35 KDA + 7 Gated MLA、ネイティブ262Kコンテキスト（HF / ModelScope、MIT、2026-11-23） |
 | **Inkling 2 Mini** | Thinking Machinesオープンウェイト循環マルチモーダルMoE、26.4B-A3.4B、20スライディング＋4グローバル、ネイティブ1Mコンテキスト（HF NVFP4、Apache 2.0、2026-11-20） |
