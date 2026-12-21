@@ -7,12 +7,16 @@
 他言語: [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [English](/llms.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt)
 UI: 簡体中国語がデフォルト（クエリなし）；`?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-カタログ（Libraryのライブ件数）: **モデル439**、**GPU251**。データ更新 **2026-12-17**（`UPDATED_AT_BEIJING`）。
+カタログ（Libraryのライブ件数）: **モデル443**、**GPU251**。データ更新 **2026-12-21**（`UPDATED_AT_BEIJING`）。
 
 ## カタログの主要モデル
 
 | モデル | 掲載理由 |
 |--------|----------|
+| **Muse Glimmer 1.5 30B** | Meta のオープンウェイト稠密マルチモーダルモデル。約 29.6B、39 スライディング + 13 グローバル、ネイティブ 1M コンテキスト（HF / ModelScope、Apache 2.0、2026-12-18） |
+| **Mistral 5 Flash Preview** | Mistral のオープンウェイトマルチモーダル MoE。422.1B-A24.1B、40 GDP + 12 DSA、ネイティブ 1M コンテキスト（HF / ModelScope、2026-12-17） |
+| **Mistral 5 Nano Preview** | Mistral のオープンウェイトマルチモーダル MoE。95.2B-A6.7B、32 GDP + 8 DSA、ネイティブ 1M コンテキスト（HF / ModelScope、MXFP4、2026-12-17） |
+| **Nemotron-Labs Cascade 3** | NVIDIA のオープンウェイト hybrid MoE。31.6B-A3.2B、23 Mamba + 23 MoE + 6 注意、ネイティブ 1M コンテキスト（HF、OpenMDW-1.1、2026-12-18） |
 | **Qwen4-35B-A3B** | Alibaba Qwen のオープンウェイトマルチモーダル MoE。35B-A3B に 20B n-gram と 2B MTP。30 GDN + 10 スパース注意、ネイティブ 1M コンテキスト（HF / ModelScope、Apache 2.0、2026-12-03） |
 | **Ling-3.2-flash** | inclusionAI のオープンウェイト混合線形マルチモーダル MoE。560B-A25B、63 KDA + 9 Gated MLA、ネイティブ 262K コンテキスト（HF / ModelScope、MIT FP8、2026-12-07） |
 | **Amazon Ergo** | Amazon FMR のオープンウェイトテキスト MoE。1.1T-A55B、48 SWA + 16 グローバル、ネイティブ 1M コンテキスト（HF / ModelScope、MXFP4、2026-12-01） |
