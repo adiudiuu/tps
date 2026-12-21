@@ -22,6 +22,7 @@ export default {
     layers: 52,
     // 6 attention blocks among 52 interleaved Mamba-2 / MoE / attention blocks
     mamba_ratio: 6 / 52,
+    query_heads: 32, // num_attention_heads；hidden/head_dim 推不出（2688/128=21）
     kv_heads: 2,
     head_dim: 128,
     hidden_size: 2688,
