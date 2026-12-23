@@ -6,12 +6,16 @@ Site: https://tps.bunai.cc/
 Source: https://github.com/adiudiuu/tps
 Languages: English (this file) / [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt) / [日本語](/llms.ja.txt). UI: Simplified Chinese default (no query); `?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`.
 
-Catalog (live counts in-app Library): **439 models**, **251 GPUs**. Data updated **2026-12-17** (`UPDATED_AT_BEIJING`).
+Catalog (live counts in-app Library): **443 models**, **251 GPUs**. Data updated **2026-12-21** (`UPDATED_AT_BEIJING`).
 
 ## Popular models you can estimate (in catalog)
 
 | Model | Why listed |
 |-------|------------|
+| **Muse Glimmer 1.5 30B** | Meta open-weight dense multimodal model, ~29.6B, 39 sliding + 13 global, native 1M ctx (HF / ModelScope, Apache 2.0, 2026-12-18) |
+| **Mistral 5 Flash Preview** | Mistral open-weight multimodal MoE, 422.1B-A24.1B, 40 GDP + 12 DSA, native 1M ctx (HF / ModelScope, 2026-12-17) |
+| **Mistral 5 Nano Preview** | Mistral open-weight multimodal MoE, 95.2B-A6.7B, 32 GDP + 8 DSA, native 1M ctx (HF / ModelScope, MXFP4, 2026-12-17) |
+| **Nemotron-Labs Cascade 3** | NVIDIA open-weight hybrid MoE, 31.6B-A3.2B, 23 Mamba + 23 MoE + 6 attention, native 1M ctx (HF, OpenMDW-1.1, 2026-12-18) |
 | **Qwen4-35B-A3B** | Alibaba Qwen open-weight multimodal MoE, 35B-A3B plus 20B n-gram and 2B MTP, 30 GDN + 10 sparse attention, native 1M ctx (HF / ModelScope, Apache 2.0, 2026-12-03) |
 | **Ling-3.2-flash** | inclusionAI open-weight hybrid-linear multimodal MoE, 560B-A25B, 63 KDA + 9 Gated MLA, native 262K ctx (HF / ModelScope, MIT FP8, 2026-12-07) |
 | **Amazon Ergo** | Amazon FMR open-weight text MoE, 1.1T-A55B, 48 SWA + 16 global, native 1M ctx (HF / ModelScope, MXFP4, 2026-12-01) |

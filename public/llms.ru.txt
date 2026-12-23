@@ -7,12 +7,16 @@
 Другие языки: [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [English](/llms.txt) / [Español](/llms.es.txt) / [한국어](/llms.ko.txt) / [日本語](/llms.ja.txt)
 Интерфейс: упрощённый китайский по умолчанию (без query); `?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-Каталог (живые счётчики в Library): **439 моделей**, **251 GPU**. Данные обновлены **2026-12-17** (`UPDATED_AT_BEIJING`).
+Каталог (живые счётчики в Library): **443 модели**, **251 GPU**. Данные обновлены **2026-12-21** (`UPDATED_AT_BEIJING`).
 
 ## Популярные модели в каталоге
 
 | Модель | Почему в списке |
 |--------|-----------------|
+| **Muse Glimmer 1.5 30B** | Открытая плотная мультимодальная модель Meta, ~29.6B, 39 скользящих + 13 глобальных, нативный контекст 1M (HF / ModelScope, Apache 2.0, 2026-12-18) |
+| **Mistral 5 Flash Preview** | Открытый мультимодальный MoE Mistral, 422.1B-A24.1B, 40 GDP + 12 DSA, нативный контекст 1M (HF / ModelScope, 2026-12-17) |
+| **Mistral 5 Nano Preview** | Открытый мультимодальный MoE Mistral, 95.2B-A6.7B, 32 GDP + 8 DSA, нативный контекст 1M (HF / ModelScope, MXFP4, 2026-12-17) |
+| **Nemotron-Labs Cascade 3** | Открытый гибридный MoE NVIDIA, 31.6B-A3.2B, 23 Mamba + 23 MoE + 6 внимания, нативный контекст 1M (HF, OpenMDW-1.1, 2026-12-18) |
 | **Qwen4-35B-A3B** | Открытый мультимодальный MoE Qwen, 35B-A3B плюс 20B n-gram и 2B MTP, 30 GDN + 10 разреженного внимания, нативный контекст 1M (HF / ModelScope, Apache 2.0, 2026-12-03) |
 | **Ling-3.2-flash** | Открытый гибридный линейный мультимодальный MoE inclusionAI, 560B-A25B, 63 KDA + 9 Gated MLA, нативный контекст 262K (HF / ModelScope, MIT FP8, 2026-12-07) |
 | **Amazon Ergo** | Открытая текстовая MoE Amazon FMR, 1.1T-A55B, 48 скользящих + 16 глобальных, нативный контекст 1M (HF / ModelScope, MXFP4, 2026-12-01) |

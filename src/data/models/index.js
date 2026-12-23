@@ -1,6 +1,10 @@
 // src/data/models/index.js
 // Models sorted by release date, newest first
 
+import muse_glimmer_1_5_30b from './muse_glimmer_1_5_30b/index.js'
+import mistral_5_flash from './mistral_5_flash/index.js'
+import mistral_5_nano from './mistral_5_nano/index.js'
+import nemotron_cascade_3_30b from './nemotron_cascade_3_30b/index.js'
 import ling3_2_flash from './ling3_2_flash/index.js'
 import qwen4_35b_a3b from './qwen4_35b_a3b/index.js'
 import nemotron_3_5_bolt_e2b from './nemotron_3_5_bolt_e2b/index.js'
@@ -442,9 +446,10 @@ import llama_pro_8b from './llama_pro_8b/index.js'
 import llama2_chinese_13b from './llama2_chinese_13b/index.js'
 import linly_7b from './linly_7b/index.js'
 
-// Registered model counts: 439 unique (Library Dense 322 + MoE 117 by type)
+// Registered model counts: 443 unique (Library Dense 323 + MoE 120 by type)
 export const DENSE_MODELS = [
   // 2026
+  muse_glimmer_1_5_30b,
   nemotron_3_5_bolt_e2b,
   olmicro_2_7b,
   olmicro_1_4b,
@@ -771,6 +776,9 @@ export const DENSE_MODELS = [
 
 export const MOE_MODELS = [
   // 2026
+  mistral_5_flash,
+  mistral_5_nano,
+  nemotron_cascade_3_30b,
   ling3_2_flash,
   qwen4_35b_a3b,
   amazon_ergo,

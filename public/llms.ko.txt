@@ -7,12 +7,16 @@
 다른 언어: [简体中文](/llms.zh.txt) / [繁體中文](/llms.zh-TW.txt) / [English](/llms.txt) / [Русский](/llms.ru.txt) / [Español](/llms.es.txt) / [日本語](/llms.ja.txt)
 UI: 간체 중국어 기본(쿼리 없음); `?lang=zh-TW` / `?lang=en` / `?lang=ru` / `?lang=es` / `?lang=ko` / `?lang=ja`
 
-카탈로그(라이브러리 실시간 집계): **모델 439개**, **GPU 251개**. 데이터 갱신 **2026-12-17** (`UPDATED_AT_BEIJING`).
+카탈로그(라이브러리 실시간 집계): **모델 443개**, **GPU 251개**. 데이터 갱신 **2026-12-21** (`UPDATED_AT_BEIJING`).
 
 ## 카탈로그의 인기 모델
 
 | 모델 | 선정 이유 |
 |------|-----------|
+| **Muse Glimmer 1.5 30B** | Meta 오픈웨이트 밀집 멀티모달 모델, 약 29.6B, 39 슬라이딩 + 13 글로벌, 네이티브 1M 컨텍스트 (HF / ModelScope, Apache 2.0, 2026-12-18) |
+| **Mistral 5 Flash Preview** | Mistral 오픈웨이트 멀티모달 MoE, 422.1B-A24.1B, 40 GDP + 12 DSA, 네이티브 1M 컨텍스트 (HF / ModelScope, 2026-12-17) |
+| **Mistral 5 Nano Preview** | Mistral 오픈웨이트 멀티모달 MoE, 95.2B-A6.7B, 32 GDP + 8 DSA, 네이티브 1M 컨텍스트 (HF / ModelScope, MXFP4, 2026-12-17) |
+| **Nemotron-Labs Cascade 3** | NVIDIA 오픈웨이트 hybrid MoE, 31.6B-A3.2B, 23 Mamba + 23 MoE + 6 어텐션, 네이티브 1M 컨텍스트 (HF, OpenMDW-1.1, 2026-12-18) |
 | **Qwen4-35B-A3B** | Alibaba Qwen 오픈웨이트 멀티모달 MoE, 35B-A3B에 20B n-gram과 2B MTP, 30 GDN + 10 희소 어텐션, 네이티브 1M 컨텍스트 (HF / ModelScope, Apache 2.0, 2026-12-03) |
 | **Ling-3.2-flash** | inclusionAI 오픈웨이트 하이브리드 선형 멀티모달 MoE, 560B-A25B, 63 KDA + 9 Gated MLA, 네이티브 262K 컨텍스트 (HF / ModelScope, MIT FP8, 2026-12-07) |
 | **Amazon Ergo** | Amazon FMR 오픈웨이트 텍스트 MoE, 1.1T-A55B, 48 SWA + 16 전역, 네이티브 1M 컨텍스트 (HF / ModelScope, MXFP4, 2026-12-01) |
